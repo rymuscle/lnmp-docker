@@ -1,0 +1,42 @@
+NEW_FILE_CODE
+# PhpStorm IDE
+.idea/
+
+# 其他常见 IDE
+.vscode/
+*.swp
+*.swo
+*~
+
+# 操作系统文件
+.DS_Store
+Thumbs.db
+
+# 日志文件
+*.log
+logs/
+
+# 环境变量配置
+.env
+.env.local
+.env.*.local
+
+# Docker 相关（如果需要忽略）
+# docker-compose.override.yml
+
+# 上传的文件（根据实际需要调整）
+uploads/
+storage/
+
+# Composer
+vendor/
+
+# Node modules (如果前端使用 npm/yarn)
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# 临时文件
+*.tmp
+*.temp
+.cache/
